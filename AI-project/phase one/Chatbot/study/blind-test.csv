@@ -1,0 +1,7 @@
+Participant,Partner,Guess,Correct,Seconds,Reason
+P01,Human,Human,Yes,180,I think it was a real person because the conversation felt natural.
+P02,Human,Bot,No,180,Because it did not seem to be natural.
+P03,Bot,Bot,Yes,180,Because it didn't sound like a real person.
+P04,Bot,Human,No,180,Because he was answering me in a natural way and it wasn't really weird.
+P05,Bot,Bot,Yes,180,Because it replies were wired.
+P06,Human,Human,Yes,180,it was obvious that I am chatting with a human being

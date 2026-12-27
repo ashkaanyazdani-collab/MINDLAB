@@ -1,0 +1,481 @@
+{
+  "not_names": [
+    "afraid",
+    "alone",
+    "angry",
+    "anxious",
+    "awesome",
+    "back",
+    "bad",
+    "bored",
+    "busy",
+    "cold",
+    "confident",
+    "confused",
+    "cool",
+    "depressed",
+    "doing",
+    "excited",
+    "exhausted",
+    "fine",
+    "from",
+    "good",
+    "great",
+    "happy",
+    "here",
+    "home",
+    "hungry",
+    "late",
+    "lazy",
+    "lonely",
+    "lost",
+    "nervous",
+    "nobody",
+    "ok",
+    "okay",
+    "playing",
+    "sad",
+    "scared",
+    "shy",
+    "sick",
+    "sleepy",
+    "sorry",
+    "stressed",
+    "stuck",
+    "student",
+    "studying",
+    "terrified",
+    "tired",
+    "unhappy",
+    "upset",
+    "worried"
+  ],
+  "greetings": [
+    "heyy 👋 how’s it going?",
+    "hey there! what are you up to?",
+    "hiya, how’s your day going?"
+  ],
+  "again": [
+    "you sent that twice 😅 did i miss something?",
+    "same message again? everything ok?",
+    "yeah, i saw that. what am i missing?"
+  ],
+  "questions": [
+    "hmm, i’m not sure. what would you say?",
+    "good question. what made you ask?",
+    "i’d have to think about that one",
+    "can you put that another way?"
+  ],
+  "reflections": [
+    "when you say “{detail}”, what do you mean?",
+    "so {detail}… how do you feel about that?",
+    "wait, {detail}? what happened?"
+  ],
+  "fallback": [
+    "oh? tell me a bit more",
+    "what happened next?",
+    "i think i missed part of that. what do you mean?",
+    "is that a good thing?",
+    "how come?",
+    "okay, i’m listening",
+    "and how do you feel about it?"
+  ],
+  "callback": [
+    "by the way, how’s it going with {topic}?",
+    "can we go back to {topic} for a sec?",
+    "earlier you mentioned {topic}. what got you thinking about it?"
+  ],
+  "pivots": [
+    "random question, what’s your ideal day off?",
+    "what’s something you’re looking forward to this week?",
+    "what do you normally do to unwind?",
+    "i could use a song recommendation. got one?"
+  ],
+  "rules": [
+    [
+      "^i(?:'m| am) (?:a |an )?(?:computer science |cs )?student",
+      [
+        "nice! what year are you in?",
+        "what made you choose your major?"
+      ]
+    ],
+    [
+      "^(?:how (?:was|is) your day|how did your day go)$",
+      [
+        "pretty quiet. i got some time to myself, which was nice. yours?"
+      ]
+    ],
+    [
+      "^(?:what (?:do you like to do|are your hobbies)|what do you do for fun)$",
+      [
+        "long walks with headphones, usually. what about you?"
+      ]
+    ],
+    [
+      "^(?:yes|no)?[ ,]*(?:tell me |give me )?(?:a |another |a terrible )?joke$",
+      [
+        "i tried to catch fog yesterday. mist.",
+        "why did the bicycle fall over? it was two tired 🙃"
+      ]
+    ],
+    [
+      "^(?:rewind(?: it| time)?|pause(?: it| time)?)$",
+      [
+        "i’d probably pick rewind. is there a day you’d go back to?"
+      ]
+    ],
+    [
+      "^(?:i (?:like|love) )?(?:messi|ronaldo)$",
+      [
+        "solid pick. what’s your favorite goal of his?"
+      ]
+    ],
+    [
+      "^i (?:like|love) you$",
+      [
+        "aw, that’s sweet of you :)"
+      ]
+    ],
+    [
+      "\\b(?:how (?:are|r) (?:you|u)|how(?:'s| is) (?:it going|your day|life)|how you doing|what'?s up)\\b",
+      [
+        "pretty good! just taking a break. how about you?",
+        "a bit sleepy honestly 😅 how’s your day going?",
+        "doing alright, thanks for asking :) you?"
+      ]
+    ],
+    [
+      "\\b(?:your name|who are you|who is this|what should i call you)\\b",
+      [
+        "i go by Alex here. what should i call you?",
+        "Alex! and you?"
+      ]
+    ],
+    [
+      "\\b(?:are (?:you|u)|you sound like|you'?re|you are|r u) (?:really |actually )?(?:a |an )?(?:human|bot|real|person|ai|robot|chatbot|eliza|machine)\\b",
+      [
+        "haha isn’t that what you’re trying to figure out?",
+        "what’s your guess so far?",
+        "what gave you that impression?"
+      ]
+    ],
+    [
+      "\\b(?:where (?:are you from|do you live|r u from)|how old are you|your age|your number|your address|your gender)\\b",
+      [
+        "keeping personal details out of this one :)",
+        "let’s keep that a mystery for now"
+      ]
+    ],
+    [
+      "what (?:are you doing|do you do|are you up to)|^wyd$",
+      [
+        "taking a little break and chatting with you. you?",
+        "currently trying to decide what to listen to. any ideas?"
+      ]
+    ],
+    [
+      "what (?:do you study|is your major)|your major",
+      [
+        "i’m into computer science. how about you?"
+      ]
+    ],
+    [
+      "(?:your favou?rite|do you like|do you love) (?:kind of )?(?:movie|film|series|tv show)s?",
+      [
+        "i’d watch a good mystery any day. seen Knives Out?",
+        "probably something animated. i love a good soundtrack"
+      ]
+    ],
+    [
+      "(?:your favou?rite|do you like) (?:song|music|band|artist)s?",
+      [
+        "mostly indie stuff lately. what’s on repeat for you?",
+        "anything chill when i’m studying. got a recommendation?"
+      ]
+    ],
+    [
+      "your favou?rite colou?r",
+      [
+        "green, especially the shade pine trees get after it rains. yours?"
+      ]
+    ],
+    [
+      "your favou?rite food",
+      [
+        "crispy potatoes in pretty much any form haha. yours?"
+      ]
+    ],
+    [
+      "^(?:do you like|have you (?:ever )?(?:seen|tried|played|heard of)) (.+)$",
+      [
+        "what do you like about {detail}?",
+        "i don’t know much about {detail} tbh. should i?"
+      ]
+    ],
+    [
+      "(?:tell me (?:a |another )?joke|make me laugh)",
+      [
+        "why did the bicycle fall over? it was two tired 🙃",
+        "what do you call fake spaghetti? an impasta. i’ll see myself out"
+      ]
+    ],
+    [
+      "^(?:good ?bye|bye|see (?:ya|you)|gtg|good ?night|take care)\\b",
+      [
+        "see you around 👋",
+        "take care! nice chatting with you"
+      ]
+    ],
+    [
+      "^(?:thanks|thank you|ty|thx)\\b",
+      [
+        "anytime :)",
+        "of course!",
+        "no worries"
+      ]
+    ],
+    [
+      "^(?:i'?m |i am |doing |pretty )?(?:fine|good|great|alright|okay|ok|well|happy|amazing|pretty good|not bad)(?:[,! ]+(?:thanks|thank you|how about you|you|wbu|hbu))*$",
+      [
+        "nice :) what have you been up to?",
+        "glad to hear it. anything fun planned?",
+        "what’s been the best part so far?"
+      ]
+    ],
+    [
+      "\\b(?:stressed|stressful|anxious|worried|nervous|overwhelmed|scared|stress|panic)\\b",
+      [
+        "that sounds like a lot. what’s the biggest thing on your mind?",
+        "is it one thing in particular or everything at once?",
+        "when did you start feeling that way?"
+      ]
+    ],
+    [
+      "\\b(?:sad|lonely|miserable|depressed|upset|unhappy|heartbroken|terrible|awful|not (?:good|great|okay|ok|well|fine))\\b",
+      [
+        "i’m sorry. want to talk about what happened?",
+        "that sounds rough. would you prefer a distraction or do you want to talk it through?",
+        "i’m listening. what’s been going on?"
+      ]
+    ],
+    [
+      "\\b(?:tired|exhausted|sleepy|can'?t sleep|insomnia)\\b",
+      [
+        "long day or a late night?",
+        "how much sleep did you get?",
+        "sounds like you could use a break"
+      ]
+    ],
+    [
+      "\\b(?:bored|boring)\\b",
+      [
+        "okay, quick one. would you rather pause time or rewind it?",
+        "want a terrible joke or a random question?"
+      ]
+    ],
+    [
+      "^(?:a |random |a random )?question$",
+      [
+        "if you could wake up anywhere tomorrow, where would you pick?"
+      ]
+    ],
+    [
+      "^i (?:feel|felt) (.+)$",
+      [
+        "what makes you feel {detail}?",
+        "do you often feel {detail}?"
+      ]
+    ],
+    [
+      "^i (?:really )?(?:want|wish|need) (.+)$",
+      [
+        "what would change if you got what you wanted?",
+        "how long have you felt that way?"
+      ]
+    ],
+    [
+      "^i (?:can'?t|cannot) (.+)$",
+      [
+        "what’s making it hard to {detail}?",
+        "have you ever managed to {detail} before?"
+      ]
+    ],
+    [
+      "^i (?:think|guess|believe) (?:that )?(.+)$",
+      [
+        "what makes you think {detail}?",
+        "were you always so sure about that?"
+      ]
+    ],
+    [
+      "^because (.+)$",
+      [
+        "ah, so it’s because {detail}. what do you want to do about it?",
+        "that makes sense. what’s next?"
+      ]
+    ],
+    [
+      "^(?:no|nah|nope|not really)$",
+      [
+        "fair enough. what would you rather talk about?",
+        "ah okay, how come?"
+      ]
+    ],
+    [
+      "^(?:yeah|yes|yep|sure|of course|definitely|exactly)$",
+      [
+        "go on, i’m curious",
+        "what makes you say that?",
+        "yeah? tell me more"
+      ]
+    ],
+    [
+      "^(?:nothing|idk|i don'?t know|not sure|not much)$",
+      [
+        "fair. want to change the subject?",
+        "same here sometimes. what do you usually do for fun?"
+      ]
+    ],
+    [
+      "^(?:why|how come)$",
+      [
+        "just curious. you don’t have to answer if you don’t feel like it"
+      ]
+    ],
+    [
+      "\\b(?:you (?:are|sound) stupid|shut up|idiot|dumb|makes no sense|you don'?t understand)\\b",
+      [
+        "yeah i might’ve missed your point. can we try that again?"
+      ]
+    ],
+    [
+      "^(?:hi+|he+y+|hello+|yo|sup)(?: there| alex)?$",
+      [
+        "heyy :) how’s your day going?",
+        "hey! what are you up to?",
+        "hi 👋 anything on your mind?"
+      ]
+    ]
+  ],
+  "topics": {
+    "exams": {
+      "pattern": "exams?|tests?|quizzes|quiz|midterms?|finals?|grades?|studying for",
+      "self": "i’m a last minute revision person, unfortunately",
+      "replies": [
+        "which subject is it?",
+        "how much time do you have left to study?",
+        "what’s the trickiest part so far?",
+        "do you study better alone or with friends?"
+      ]
+    },
+    "your project": {
+      "pattern": "projects?|assignments?|homework|deadlines?|mindlab",
+      "self": "i like the building part more than the report",
+      "replies": [
+        "what are you building?",
+        "is it a group thing or are you working solo?",
+        "how close are you to finishing it?",
+        "what’s been the hardest part of it?"
+      ]
+    },
+    "coding": {
+      "pattern": "python|coding|programming|computer science|debug(?:ging)?|code|javascript|bugs?|software",
+      "self": "i like Python. it’s easy to try out little ideas",
+      "replies": [
+        "what are you working on at the moment?",
+        "would you rather build something new or fix a tricky bug?",
+        "how did you get into programming?"
+      ]
+    },
+    "AI": {
+      "pattern": "artificial intelligence|ai|chatgpt|eliza|turing test|machine learning",
+      "self": "i like the question of what counts as understanding",
+      "replies": [
+        "do you think a good conversation is enough to prove intelligence?",
+        "what got you interested in AI?",
+        "how would you test whether a machine really understood something?"
+      ]
+    },
+    "university": {
+      "pattern": "college|uni|university|professors?|classes|campus|lectures?|school",
+      "self": "i’m more of a library person than a lecture person",
+      "replies": [
+        "what’s your favorite class this term?",
+        "what do you study?",
+        "are you more productive at home or on campus?"
+      ]
+    },
+    "music": {
+      "pattern": "mus(ic|ician)|songs?|concerts?|albums?|guitar|piano|jazz|rock|pop|rap|singers?|playlist",
+      "self": "mostly mellow stuff when i’m working",
+      "replies": [
+        "what’s the last song you had on repeat?",
+        "who should i add to my playlist?",
+        "do you listen while you study too?"
+      ]
+    },
+    "films": {
+      "pattern": "movies?|cinema|films?|netflix|series|anime|tv shows?",
+      "self": "i love a mystery where you can actually guess the ending",
+      "replies": [
+        "what’s the last thing you watched?",
+        "what’s one you could watch over and over?",
+        "any recommendations for tonight?"
+      ]
+    },
+    "football": {
+      "pattern": "football|soccer|messi|ronaldo|barcelona|arsenal|real madrid",
+      "self": "i like watching close games more than following one team",
+      "replies": [
+        "who do you support?",
+        "do you play too, or mostly watch?",
+        "best match you’ve ever seen?"
+      ]
+    },
+    "games": {
+      "pattern": "games?|gaming|minecraft|chess|playstation",
+      "self": "i like puzzle games and co-op stuff",
+      "replies": [
+        "what are you playing lately?",
+        "solo or with friends?",
+        "what’s your favorite part of playing?"
+      ]
+    },
+    "family": {
+      "pattern": "famil(?:y|ies)|mother|mom|dad|father|parents?|sister|brother",
+      "self": "i’d rather leave family details out of this chat",
+      "replies": [
+        "are you close with your family?",
+        "how are things at home?",
+        "what do you wish they understood about you?"
+      ]
+    },
+    "friends": {
+      "pattern": "friends?|bestie|roommate|teammates?|girlfriend|boyfriend",
+      "self": "i like hanging out in small groups",
+      "replies": [
+        "how did you meet?",
+        "when did you last hang out?",
+        "what are they like?"
+      ]
+    },
+    "food": {
+      "pattern": "food|dinner|lunch|eat|pizza|hungry|cooking|coffee|tea|breakfast",
+      "self": "i’m always up for coffee and something sweet",
+      "replies": [
+        "what are you in the mood for?",
+        "what’s your go-to comfort food?",
+        "do you cook much?"
+      ]
+    },
+    "travel": {
+      "pattern": "travel(?:ing|ling)?|vacation|holidays?|trip|shiraz|tehran|iran",
+      "self": "i’d love a quiet weekend somewhere near the sea",
+      "replies": [
+        "what’s one place you’d love to go back to?",
+        "what would you recommend seeing first?",
+        "are you more into cities or nature?"
+      ]
+    }
+  }
+}
