@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.patch
+*.log
+*.db
+*.sql
+*.pdf
+AI_LOG.md
+data/
+solutions/

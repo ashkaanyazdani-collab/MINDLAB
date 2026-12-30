@@ -1,0 +1,43 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #f5f4ed;
+  color: #163c37;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+main { width: min(91%, 30rem); margin: clamp(1.5rem, 7vh, 5rem) auto }
+header, footer { display: flex; align-items: center; justify-content: space-between }
+header { font: bold .8rem monospace; letter-spacing: .12em }
+header b { color: #bc481e; font-size: 1.65rem; vertical-align: middle }
+h1 { margin: 1.75rem 0 0; font-size: clamp(2rem, 9vw, 3rem); letter-spacing: -.05em }
+p { margin: .25rem 0 1.5rem; color: #48635e }
+section { padding: 5%; background: white; border: 1px solid #d6ded7; border-radius: 1.4rem }
+#grid {
+  display: grid;
+  grid-template-columns: 1rem repeat(5, 1fr);
+  gap: clamp(4px, 1vw, 8px);
+  align-items: center;
+  text-align: center;
+  font: bold .85rem monospace;
+}
+button {
+  background: #e6eee9;
+  border: 1px solid #cfddd6;
+  border-radius: 14%;
+  aspect-ratio: 1;
+  cursor: pointer;
+}
+button:hover { background: #c1e0cf }
+button:focus-visible { outline: 3px solid #bc481e }
+button[aria-pressed=true] { background: #16544a }
+button[aria-pressed=true]::after {
+  content: "";
+  display: block;
+  margin: auto;
+  width: 50%;
+  aspect-ratio: 1;
+  background: #ffba79;
+  border-radius: 50%;
+}
+footer { margin-top: 5%; border-top: 1px solid #dde5e1; padding-top: 4%; font-size: .95rem }
+strong { background: #f5f4ed; padding: .3rem .7rem; border-radius: .5rem; font-family: monospace }
